@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets / sensitive input-output data
+*.env
+*.secret
+*.credentials
+via*.txt
+proxy*.txt
+output*.txt
+result*.txt
+accounts*.txt
+cookies*.txt
+data/
+outputs/
+results/
+
+# User-specific local files
+*.local
